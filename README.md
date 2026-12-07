@@ -1,4 +1,4 @@
-# Kudzo90-Students-Pass-Fail-Predictor-1
+# Kudzo90-Students-Pass-Fail-Predictor
 # 🚨 Trajectory-Based Early Warning System
 
 ## Student Pass/Fail Prediction System
@@ -674,7 +674,7 @@ This project is licensed under the MIT License - see the LICENSE file for detail
 For questions, issues, or suggestions:
 
 - **Email**: [wondere@mthashana.edu.za]/[jewk90@yahoo.co.za]
-- **GitHub Issues**: [repository-url/issues]
+- **GitHub Issues**: [https://github.com/Kudzo90/Kudzo90-Students-Pass-Fail-Predictor/issues]
 
 
 ---
